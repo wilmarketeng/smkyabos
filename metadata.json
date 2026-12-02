@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Administrasi SMK YABOS",
+  "description": "Sistem Administrasi Terpadu SMK YABOS - Yayasan Alfarizi Boarding School untuk pengelolaan data siswa, pembayaran, guru, surat menyurat, arsip, dan akun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
